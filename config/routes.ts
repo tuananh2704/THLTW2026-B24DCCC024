@@ -79,6 +79,12 @@
 		layout: false,
 		hideInMenu: true,
 	},
+		{
+	path: '/san-pham',
+	name: 'Quản lý sản phẩm',
+	icon: 'AppstoreOutlined',
+	component: './SanPham',
+	},
 	{
 		path: '/',
 	},
@@ -95,4 +101,7 @@
 	{
 		component: './exception/404',
 	},
+
+	
+
 ];
