@@ -79,12 +79,35 @@
 		layout: false,
 		hideInMenu: true,
 	},
-		{
+	{
 	path: '/san-pham',
 	name: 'Quản lý sản phẩm',
 	icon: 'AppstoreOutlined',
 	component: './SanPham',
 	},
+
+	{
+	path: '/san-pham-2',
+	name: 'Quản lý sản phẩm 2',
+	icon: 'ShopOutlined',
+	component: './SanPham2',
+	},
+
+		{
+	path: '/don-hang',
+	name: 'Quản lý đơn hàng',
+	icon: 'ShoppingCartOutlined',
+	component: './DonHang',
+	},
+	{
+  path: '/thong-ke',
+  name: 'Thống kê',
+  icon: 'BarChartOutlined',
+  component: './ThongKe',
+},
+
+
+
 	{
 		path: '/',
 	},
