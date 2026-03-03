@@ -99,11 +99,25 @@
 	icon: 'ShoppingCartOutlined',
 	component: './DonHang',
 	},
+		{
+	path: '/thong-ke',
+	name: 'Thống kê',
+	icon: 'BarChartOutlined',
+	component: './ThongKe',
+	},
+
 	{
-  path: '/thong-ke',
-  name: 'Thống kê',
-  icon: 'BarChartOutlined',
-  component: './ThongKe',
+  path: '/tro-choi-doan-so',
+  name: 'Trò chơi đoán số',
+  icon: 'SmileOutlined',
+  component: './TroChoiDoanSo',
+},
+
+	{
+  path: '/quan-ly-hoc-tap',
+  name: 'Quản lý học tập',
+  icon: 'BookOutlined',
+  component: './QuanLyHocTap',
 },
 
 
