@@ -119,8 +119,40 @@
   icon: 'BookOutlined',
   component: './QuanLyHocTap',
 },
+	{
+	path: '/oan-tu-ti',
+	name: 'Oẳn tù tì',
+	icon: 'SmileOutlined',
+	component: './OanTuTi',
+	},
 
-
+{
+  path: '/ngan-hang-cau-hoi',
+  name: 'Ngân hàng câu hỏi',
+  icon: 'DatabaseOutlined',
+  routes: [
+    {
+      path: '/ngan-hang-cau-hoi/khoi-kien-thuc',
+      name: 'Khối kiến thức',
+      component: './KhoiKienThuc',
+    },
+    {
+      path: '/ngan-hang-cau-hoi/mon-hoc',
+      name: 'Môn học',
+      component: './MonHoc',
+    },
+    {
+      path: '/ngan-hang-cau-hoi/cau-hoi',
+      name: 'Câu hỏi',
+      component: './CauHoi',
+    },
+    {
+      path: '/ngan-hang-cau-hoi/de-thi',
+      name: 'Đề thi',
+      component: './DeThi',
+    },
+  ],
+},
 
 	{
 		path: '/',
