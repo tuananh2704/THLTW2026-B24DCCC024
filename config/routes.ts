@@ -153,6 +153,13 @@
     },
   ],
 },
+{
+  path: '/dat-lich',
+  name: 'Đặt lịch dịch vụ', // hiển thị tiếng Việt OK
+  icon: 'CalendarOutlined',
+  component: './DatLich', // 👈 sửa lại
+},
+
 
 	{
 		path: '/',
