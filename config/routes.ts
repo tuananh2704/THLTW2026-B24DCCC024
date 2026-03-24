@@ -160,6 +160,13 @@
   component: './DatLich', // 👈 sửa lại
 },
 
+{
+  path: '/van-bang',
+  name: 'TH04 - Quản lí văn bằng',
+  icon: 'solution',
+  component: './TH04_VanBang',
+},
+
 
 	{
 		path: '/',
