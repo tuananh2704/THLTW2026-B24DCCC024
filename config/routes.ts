@@ -166,6 +166,11 @@
   icon: 'solution',
   component: './TH04_VanBang',
 },
+{
+  path: '/th05',
+  name: 'TH05',
+  component: './TH05',
+},
 
 
 	{
