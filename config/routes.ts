@@ -171,6 +171,12 @@
   name: 'TH05',
   component: './TH05',
 },
+{
+  path: '/th06',
+  name: 'TH06',
+  icon: 'EnvironmentOutlined',
+  component: './TH06',
+},
 
 
 	{
