@@ -177,7 +177,11 @@
   icon: 'EnvironmentOutlined',
   component: './TH06',
 },
-
+{
+  path: '/ktgk',
+  name: 'KTGK - Quản lý khóa học',
+  component: './KTGK',
+},
 
 	{
 		path: '/',
