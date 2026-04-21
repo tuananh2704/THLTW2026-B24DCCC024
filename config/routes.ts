@@ -182,6 +182,39 @@
   name: 'KTGK - Quản lý khóa học',
   component: './KTGK',
 },
+{
+  path: '/th07',
+  name: 'TH07 - Blog',
+  icon: 'ReadOutlined',
+  component: './TH07', // 🔥 THÊM DÒNG NÀY
+  routes: [
+    {
+      path: '/th07',
+      name: 'Trang chủ',
+      component: './TH07',
+    },
+    {
+      path: '/th07/about',
+      name: 'Giới thiệu',
+      component: './TH07/About',
+    },
+    {
+      path: '/th07/manage-post',
+      name: 'Quản lý bài viết',
+      component: './TH07/ManagePost',
+    },
+    {
+      path: '/th07/manage-tag',
+      name: 'Quản lý thẻ',
+      component: './TH07/ManageTag',
+    },
+    {
+      path: '/th07/:id',
+      component: './TH07/Detail',
+      hideInMenu: true,
+    },
+  ],
+},
 
 	{
 		path: '/',
