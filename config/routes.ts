@@ -215,6 +215,47 @@
     },
   ],
 },
+{
+  path: '/th08',
+  name: 'TH08 - Fitness',
+  icon: 'FireOutlined',
+  routes: [
+    {
+      path: '/th08',
+      redirect: '/th08/dashboard',
+    },
+
+    {
+      path: '/th08/dashboard',
+      name: 'Dashboard',
+      component: './TH08/Dashboard',
+    },
+
+    {
+      path: '/th08/workout',
+      name: 'Workout Log',
+      component: './TH08/WorkoutLog',
+    },
+
+    {
+      path: '/th08/health',
+      name: 'Health Log',
+      component: './TH08/HealthLog',
+    },
+
+    {
+      path: '/th08/goals',
+      name: 'Goals',
+      component: './TH08/Goals',
+    },
+
+    {
+      path: '/th08/exercise',
+      name: 'Exercise Library',
+      component: './TH08/ExerciseLibrary',
+    },
+  ],
+},
 
 	{
 		path: '/',
