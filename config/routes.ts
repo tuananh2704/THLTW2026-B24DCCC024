@@ -256,6 +256,12 @@
     },
   ],
 },
+{
+  path: '/th09',
+  name: 'TH09 - Kanban',
+  icon: 'ProjectOutlined',
+  component: './TH09',
+},
 
 	{
 		path: '/',
